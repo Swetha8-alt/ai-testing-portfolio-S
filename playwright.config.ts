@@ -20,7 +20,7 @@ export default defineConfig({
 
   use: {
     baseURL: 'https://demo.playwright.dev/todomvc/',
-    headless: false, // Runs only Chromium in headed mode
+    headless: true,
     launchOptions: {
       // Slows down Playwright operations by 500 milliseconds
       slowMo: 2000,

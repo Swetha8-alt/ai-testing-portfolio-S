@@ -4,7 +4,7 @@ import pytest
 
 from deepeval import assert_test
 from deepeval.test_case import LLMTestCase, LLMTestCaseParams
-from deepeval.metrics import GEval, AnswerRelevancyMetric
+from deepeval.metrics import GEval, AnswerRelevancyMetric, HallucinationMetric
 from deepeval.models import OllamaModel
 
 from src.airlinecancel_chatbot import ask_airlinecancel_chatbot
@@ -62,6 +62,11 @@ correctness_metric = GEval(
     model=judge_model
 )
 
+# 3. Hallucination Metric: Detects if the chatbot response contains information not present in the expected answer or policy.
+hallucination_metric = HallucinationMetric(
+    threshold=0.5,
+    model=judge_model
+)
 
 # Execute test cases
 @pytest.mark.parametrize("data", test_data)
@@ -85,11 +90,16 @@ def test_cancellation_policy(data):
         expected_output=expected_answer
     )
 
+    relevancy_metric.measure(test_case)
+
+    print(f"Judge Evaluation Cost: ${relevancy_metric.evaluation_cost:.6f}")
+
     # Run evaluation
     assert_test(
         test_case,
         [
             relevancy_metric,
-            correctness_metric
+            correctness_metric,
+            hallucination_metric
         ]
     )

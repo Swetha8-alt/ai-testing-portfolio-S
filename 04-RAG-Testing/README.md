@@ -5,6 +5,7 @@ This project demonstrates testing of Retrieval-Augmented Generation (RAG) archit
 
 The application retrieves relevant legal documents from a knowledge base and generates responses using an LLM.
 
+
 ## RAG Architecture
 1. User submits a query.
 2. Query embedding is generated.
@@ -48,3 +49,17 @@ The application retrieves relevant legal documents from a knowledge base and gen
 - Grounding validation reports
 - Test datasets
 - Performance results
+
+## ingest.py
+Ingestion is usually executed when a document is first added or updated, not every time a customer asks a question.
+
+
+## Chunk a PDF
+Run the chunking script from the project root to extract the baggage policy PDF
+into overlapping text chunks saved at `dataset/chunks.json`:
+
+```powershell
+.\.venv\Scripts\python.exe src\chunking.py
+```
+
+The script requires `documents/baggage_policy.pdf` to exist.
