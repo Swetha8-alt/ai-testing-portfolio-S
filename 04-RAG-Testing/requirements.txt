@@ -1,0 +1,5 @@
+chromadb
+pymupdf
+requests
+pytest
+deepeval

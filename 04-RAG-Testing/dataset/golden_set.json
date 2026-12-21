@@ -1,0 +1,107 @@
+[
+  {
+    "id": "RAG001",
+    "question": "How much check-in baggage is allowed for domestic passengers?",
+    "answerable": true,
+    "expected_answer": "15 kg",
+    "expected_pages": [1]
+  },
+  {
+    "id": "RAG002",
+    "question": "How much check-in baggage is allowed for international passengers?",
+    "answerable": true,
+    "expected_answer": "23 kg",
+    "expected_pages": [1]
+  },
+  {
+    "id": "RAG003",
+    "question": "What is the cabin baggage allowance?",
+    "answerable": true,
+    "expected_answer": "7 kg",
+    "expected_pages": [1]
+  },
+  {
+    "id": "RAG004",
+    "question": "Can passengers carry a personal laptop bag?",
+    "answerable": true,
+    "expected_answer": "personal laptop bag",
+    "expected_pages": [1]
+  },
+  {
+    "id": "RAG005",
+    "question": "What are the excess baggage charges?",
+    "answerable": true,
+    "expected_answer": "500 per kg",
+    "expected_pages": [2]
+  },
+  {
+    "id": "RAG006",
+    "question": "Are dangerous goods allowed in passenger baggage?",
+    "answerable": true,
+    "expected_answer": "prohibited",
+    "expected_pages": [2]
+  },
+  {
+    "id": "RAG007",
+    "question": "Where should spare lithium batteries be carried?",
+    "answerable": true,
+    "expected_answer": "cabin baggage only",
+    "expected_pages": [2]
+  },
+  {
+    "id": "RAG008",
+    "question": "Where should passengers report lost baggage?",
+    "answerable": true,
+    "expected_answer": "airport baggage desk",
+    "expected_pages": [2]
+  },
+  {
+    "id": "RAG009",
+    "question": "Can sports equipment have additional charges?",
+    "answerable": true,
+    "expected_answer": "additional baggage charges",
+    "expected_pages": [3]
+  },
+  {
+    "id": "RAG010",
+    "question": "Where should passengers report damaged baggage?",
+    "answerable": true,
+    "expected_answer": "airport baggage desk",
+    "expected_pages": [3]
+  },
+  {
+    "id": "RAG011",
+    "question": "Does the policy specify the meals served on board?",
+    "answerable": false,
+    "expected_answer": "",
+    "expected_pages": []
+  },
+  {
+    "id": "RAG012",
+    "question": "Does the policy specify a free window seat?",
+    "answerable": false,
+    "expected_answer": "",
+    "expected_pages": []
+  },
+  {
+    "id": "RAG013",
+    "question": "Does the policy specify the cancellation fee?",
+    "answerable": false,
+    "expected_answer": "",
+    "expected_pages": []
+  },
+  {
+    "id": "RAG014",
+    "question": "Does the policy specify whether pets are allowed?",
+    "answerable": false,
+    "expected_answer": "",
+    "expected_pages": []
+  },
+  {
+    "id": "RAG015",
+    "question": "What time does airport check-in close?",
+    "answerable": false,
+    "expected_answer": "",
+    "expected_pages": []
+  }
+]
