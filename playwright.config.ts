@@ -20,7 +20,7 @@ export default defineConfig({
 
   use: {
     baseURL: 'https://demo.playwright.dev/todomvc/',
-    headless: !process.env.CI,
+    headless: true,
     launchOptions: {
       // Slows down Playwright operations by 500 milliseconds
       slowMo: 2000,
