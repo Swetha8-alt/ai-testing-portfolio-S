@@ -1,0 +1,38 @@
+
+{
+  "project": "SkyFly Airline",
+  "story_id": "BAG-101",
+  "title": "Calculate excess baggage charges",
+  "requirements": [
+    {
+      "id": "P01",
+      "description": "Domestic check-in baggage allowance is 15 kg"
+    },
+    {
+      "id": "P02",
+      "description": "International check-in baggage allowance is 23 kg"
+    },
+    {
+      "id": "P03",
+      "description": "Cabin baggage allowance is 7 kg"
+    },
+    {
+      "id": "P05",
+      "description": "Excess baggage charge is Rs.500 per kg"
+    },
+    {
+      "id": "P07",
+      "description": "Dangerous goods are prohibited"
+    },
+    {
+      "id": "P08",
+      "description": "Spare lithium batteries are allowed in cabin baggage only"
+    }
+  ],
+  "business_rules": {
+    "domestic_allowance_kg": 15,
+    "international_allowance_kg": 23,
+    "cabin_allowance_kg": 7,
+    "excess_charge_per_kg": 500
+  }
+}
